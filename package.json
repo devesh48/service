@@ -6,12 +6,26 @@
     "start": "node ./bin/www"
   },
   "dependencies": {
-    "body-parser": "~1.18.2",
+    "body-parser": "^1.20.9",
     "cookie-parser": "~1.4.3",
     "debug": "~2.6.9",
-    "express": "~4.15.5",
+    "express": "^4.20.0",
     "jade": "~1.11.0",
-    "morgan": "~1.9.0",
+    "morgan": "^1.12.1",
     "serve-favicon": "~2.4.5"
+  },
+  "overrides": {
+    "clean-css": "^4.1.11",
+    "constantinople": "^3.1.1",
+    "cookie": "^0.7.0",
+    "mime": "^1.4.1",
+    "minimist": "^0.2.4",
+    "on-headers": "^1.1.0",
+    "path-to-regexp": "^0.1.13",
+    "proxy-addr": "^2.0.8",
+    "qs": "^6.16.0",
+    "send": "^0.19.0",
+    "serve-static": "^1.16.0",
+    "uglify-js": "^2.6.0"
   }
 }
